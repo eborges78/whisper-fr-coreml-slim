@@ -1,0 +1,58 @@
+# Hyperparameters for fine-tuning `openai/whisper-base` on Multilingual
+# LibriSpeech French. Same recipe as `tiny-fr.yaml` but slower learning
+# rate and one more epoch — base has 2× the parameters and tolerates a
+# longer schedule without overfitting.
+#
+# Dataset rationale: same as tiny-fr.yaml. CV17 was pulled from HF in
+# Oct 2025; MLS is parquet-native and matches the audiobook reads
+# distribution of the TTS audio our model validates downstream.
+
+base_model: openai/whisper-base
+target_language: fr
+target_task: transcribe
+output_hf_repo: eborges78/whisper-base-french
+
+dataset:
+  name: facebook/multilingual_librispeech
+  config: french
+  split_train: "train"
+  split_eval: "test"
+  smoke_split_train: "1_hours"
+  transcript_column: transcript
+  # 60 h — base has enough capacity to use more data without speaker overfit.
+  max_train_hours: 60
+  sampling_rate: 16000
+
+training:
+  num_train_epochs: 5
+  per_device_train_batch_size: 16        # base is 2× tiny → halve batch
+  per_device_eval_batch_size: 8
+  gradient_accumulation_steps: 2          # keep effective batch ≈ tiny's
+  learning_rate: 6.0e-6
+  warmup_steps: 500
+  lr_scheduler_type: linear
+  fp16: false  # See tiny-fr.yaml — MPS grad scaler needs torch ≥ 2.8
+  predict_with_generate: true
+  generation_max_length: 225
+  eval_strategy: steps
+  eval_steps: 1000
+  save_strategy: steps
+  save_steps: 1000
+  save_total_limit: 2
+  load_best_model_at_end: true
+  metric_for_best_model: wer
+  greater_is_better: false
+  logging_steps: 100
+  report_to: none
+
+augmentation:
+  spec_augment: true
+  time_mask_param: 30
+  freq_mask_param: 27
+
+quality_gate:
+  # base multilingual baseline on Common Voice FR is ~25 % WER per OpenAI
+  # paper. We expect ≤ 10 % after fine-tune.
+  baseline_multilingual_base_wer: 0.25
+  target_wer_max: 0.10
+  required_delta: 0.15

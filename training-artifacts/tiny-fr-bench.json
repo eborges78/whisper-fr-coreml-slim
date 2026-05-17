@@ -1,0 +1,309 @@
+{
+  "target": "/workspace/checkpoints/tiny-fr/checkpoint-1128",
+  "target_kind": "hf-repo",
+  "clip_count": 50,
+  "wer_overall": 0.42961757526444266,
+  "elapsed_seconds": 87.54608286201255,
+  "per_clip": [
+    {
+      "clip_id": "000_907f2718",
+      "reference": "les reportages télévisés montrent de la fumée blanche provenant de l'usine",
+      "hypothesis": "les reportages délivés et montrent de la fumée blanche provenant de l'usine",
+      "wer": 0.18181818181818182
+    },
+    {
+      "clip_id": "001_9b80e986",
+      "reference": "évitez de ne pas laisser le tissu surchauffer ce qui peut causer son rétrécissement ou dans les cas extrêmes le brûler",
+      "hypothesis": "évité de ne pas laisser le tissu surchauffé ce qui peut causer son rétrécissement ou dans l'éca extrême le brûlait",
+      "wer": 0.2857142857142857
+    },
+    {
+      "clip_id": "002_b66ef79a",
+      "reference": "il a ensuite été transféré au centre hospitalier addenbrooke's hospital de cambridge",
+      "hypothesis": "il a ensuite été transféré au centre-espitalier à d'un mroux hospital de",
+      "wer": 0.4166666666666667
+    },
+    {
+      "clip_id": "003_62ad9a9c",
+      "reference": "giancarlo fisichella a perdu le contrôle de sa voiture et a terminé la course peu après le démarrage",
+      "hypothesis": "j'aime qu'un l'eau ici chêla a perdu le contrôle de sa voiture et a terminé le gorspeu après le démarche",
+      "wer": 0.5
+    },
+    {
+      "clip_id": "004_efbc2c1d",
+      "reference": "tous les noms suivis du mot sie qui signifie vous commencent toujours par une majuscule même au milieu d'une phrase",
+      "hypothesis": "tout les noms suivit du mot esi qui se n'y fit vous commence toujours par une majuscul même au milieu d'une phrase",
+      "wer": 0.4
+    },
+    {
+      "clip_id": "005_da2b54b6",
+      "reference": "la corrélation entre la pathologie du cerveau et le comportement soutient les scientifiques dans leurs recherches",
+      "hypothesis": "la co rédation entre la pathologie du cerveau et du comportement souten les scientifiques dans leur recherche",
+      "wer": 0.375
+    },
+    {
+      "clip_id": "006_2f5b3b4e",
+      "reference": "il attaquait également tout ce qui entrait dans l'eau même un dinosaure géant tel qu'un t rex n'était pas de taille contre lui",
+      "hypothesis": "il attaquait également tout ce qui entrait non l'eau même en dit nos orgions telles qu'un direct ce n'était pas de taille contre lui",
+      "wer": 0.34782608695652173
+    },
+    {
+      "clip_id": "007_1d7c5754",
+      "reference": "madagascar est de loin le plus grand pays et même un continent à lui tout seul s'agissant de faune",
+      "hypothesis": "ma n'est qu'à ce cas maintenant le plus grand pays et même incontinent à lui se tout seul ne s'agissant de fonds",
+      "wer": 0.5789473684210527
+    },
+    {
+      "clip_id": "008_efcc86e9",
+      "reference": "la fédération américaine de gymnastique soutient la lettre du comité olympique des états-unis et accepte la nécessité absolue de la famille olympique de promouvoir un environnement sûr pour tous nos athlètes",
+      "hypothesis": "la fédération américaine de gynastique soutient la lettre du comité au lampi que des États-Unis et accepte la nécessité absolue de la famille au lampi de promouvoir un environnement sûr pour tous dans notre lettre",
+      "wer": 0.2903225806451613
+    },
+    {
+      "clip_id": "009_e88242fa",
+      "reference": "de manière générale deux comportements peuvent émerger lorsqu'un manager devient le chef d'anciens collègues. d'une des extrémités du spectre étant d'essayer de rester « le bon copain » ou la bonne copine",
+      "hypothesis": "de manière générale deux comportements peuvent émerger lorsqu'un manard geor devient le chef dans cinq lègues d'une des extrémités du spectre étant essayé de rester le bout copain où la bonne copine",
+      "wer": 0.26666666666666666
+    },
+    {
+      "clip_id": "010_29bded50",
+      "reference": "des chercheurs de l'université de princeton aux états-unis et de l'université d'uppsala en suède ont indiqué que la nouvelle espèce avait évolué en seulement deux générations bien que ce processus ait été estimé beaucoup plus long suite à la reproduction entre un pinson de darwin endémique geospiza fortis et le pinson immigrant à bec conique geospiza conirostris",
+      "hypothesis": "des chercheurs mon université de printemps nous étaient unis de l'université de psalah en suit à n'entendre d'y qui que la nouvelle espèce avait éfolué en seulement deux générations les uns que je processus s'étaient estimés beaucoup plus longs suite à la reproduction en travaillant par son de d'arwin andemic j'ospeis à fortice et le passion et minroir à becconique j'ospeisa à connice",
+      "wer": 0.6491228070175439
+    },
+    {
+      "clip_id": "011_62ad9a9c",
+      "reference": "giancarlo fisichella a perdu le contrôle de sa voiture et a terminé la course peu après le démarrage",
+      "hypothesis": "j'en carno fit tirer à perdu le contrôle de sa voiture et à terminer la course peu après le démarrage",
+      "wer": 0.3888888888888889
+    },
+    {
+      "clip_id": "012_29bded50",
+      "reference": "des chercheurs de l'université de princeton aux états-unis et de l'université d'uppsala en suède ont indiqué que la nouvelle espèce avait évolué en seulement deux générations bien que ce processus ait été estimé beaucoup plus long suite à la reproduction entre un pinson de darwin endémique geospiza fortis et le pinson immigrant à bec conique geospiza conirostris",
+      "hypothesis": "des chercheurs de l'université de prince tonne aux États-Unis et de l'université d'eux-psalas ensuite ont indiqué que la nouvelle espèce avait évolué en seulement deux générations bien que ce processus était sestimé beaucoup plus longs suite à la reproduction entre eux un pinceau de Darwin endémique jospisa fortice et le pinceau imigant avec conique jospisa connirostrice",
+      "wer": 0.3333333333333333
+    },
+    {
+      "clip_id": "013_b66ef79a",
+      "reference": "il a ensuite été transféré au centre hospitalier addenbrooke's hospital de cambridge",
+      "hypothesis": "il ensuite était transféré au centre hospitalier da denne box hospital de",
+      "wer": 0.5
+    },
+    {
+      "clip_id": "014_654c0a65",
+      "reference": "construite par les égyptiens au cours du troisième millénaire avant j-c la grande pyramide est l'une des nombreuses structures géantes érigées en l'honneur des pharaons décédés",
+      "hypothesis": "par les égyptiens en cours de la treu du troisième mille aînaires avant j'escri la grande pyramide et lune des nombreuses structures géantes rg en honneur des pharons des cd",
+      "wer": 0.5769230769230769
+    },
+    {
+      "clip_id": "015_3c983a42",
+      "reference": "ils proposent généralement des offres spéciales de plats de boissons et de divertissements afin de maintenir la bonne humeur des invités et de les garder sur place",
+      "hypothesis": "de propos généralement des offres spéciales de plats de boisson et de divertissement en afin de maintenir la bonne humeur en déservité et de le garner sur place",
+      "wer": 0.3333333333333333
+    },
+    {
+      "clip_id": "016_5122a074",
+      "reference": "d'après le u.s. corps of engineers une pluviométrie de 6 pouces pourrait ouvrir une brèche dans les digues précédemment endommagées",
+      "hypothesis": "l'après lui est-ce qu'en revint d'inverse une plus jeune maîtrée de si pouce pour y ouvrir une breche dans l'édique précédemment d'hommager",
+      "wer": 0.8571428571428571
+    },
+    {
+      "clip_id": "017_617760fe",
+      "reference": "tout comme la lune exerce une traction sur la terre provoquant des marées la voie lactée exerce une force sur la galaxie du sagittaire",
+      "hypothesis": "tout comme la lune exerce une traction sur la terre provoquante des marais la voix lactée exerce une force sur la galaxie du salut d'air",
+      "wer": 0.20833333333333334
+    },
+    {
+      "clip_id": "018_695831bf",
+      "reference": "pour les springboks ce fut la fin d'une série de cinq défaites",
+      "hypothesis": "pour l'esprit de boxe se fût la fin d'une cerine de sang du défaite",
+      "wer": 0.75
+    },
+    {
+      "clip_id": "019_85ac48b7",
+      "reference": "les gens écrivent maintenant des messages sur des écrans d'ordinateur sans jamais avoir à s'approcher d'un taille-crayon",
+      "hypothesis": "les jours écrivent maintenant des messages sur des écran d'ordinateur sont jamais à avoir s'approché non t'a écriuant",
+      "wer": 0.47058823529411764
+    },
+    {
+      "clip_id": "020_c5fe70eb",
+      "reference": "mais situé dans les « tropiques élevées » à seulement quelques degrés au nord de l'équateur il faudra vous adapter à la chaleur toujours et à un fort rayonnement du soleil quand le ciel est dégagé ce qui est plus rare",
+      "hypothesis": "mais si tu es dans les tropiques élevés à seulement quelques degrés au nord de l'égoitard faudra vous adapter à la chaleur toujours et en forêtement du soleil quand le ciel est dégagé ce qui est plus rare",
+      "wer": 0.2564102564102564
+    },
+    {
+      "clip_id": "021_a629debd",
+      "reference": "dans un carrosse ils sont rentrés à paris entourés d'une foule de gens qui hurlent et crient des menaces contre le roi et la reine",
+      "hypothesis": "versa chaos s'y sont rentrés à paris en tourait d'une foule de gens qui hurrent des cris les menaces contre le roi la rêve",
+      "wer": 0.48
+    },
+    {
+      "clip_id": "022_390f8a17",
+      "reference": "par exemple des étudiants de l'école bennet en caroline du nord conçoivent chaque année un site web consacré à leur visite de la capitale de l'état chaque année le site est remis à jour mais les anciennes versions sont conservées en ligne pour servir d'album",
+      "hypothesis": "par exemple des étudiants de l'école benette en carmiens d'une heure qu'on soit àves chaque année un sitout à becon sacré leur visite de la capitale de l'état chaque année le sitout est remis un jour mais les enseignes versions sont conservés en ligne pour servir d'album",
+      "wer": 0.3333333333333333
+    },
+    {
+      "clip_id": "023_013914ac",
+      "reference": "il a qualifié les rumeurs de « bavardages et de bêtises politiques »",
+      "hypothesis": "il n'a qu'à l'infile humeur ne m'arrandage une bêtise politique",
+      "wer": 0.9090909090909091
+    },
+    {
+      "clip_id": "024_41f9f52c",
+      "reference": "les ressources végétales les plus facilement accessibles seraient les protéines contenues dans les feuilles et les légumineuses mais celles-ci sont difficiles à digérer pour des primates comme nous à moins d'être cuites",
+      "hypothesis": "le ressource vagital est plus facilement accessible serait les protéines contenus dans les feuilles et les légumineuses mais celle-ci sont difficiles à digérer quand pour les primates courveaux menons un moins d'être cuite",
+      "wer": 0.4375
+    },
+    {
+      "clip_id": "025_2faa914f",
+      "reference": "la norme 802.11n fonctionne à la fois sur les fréquences 2,4 ghz et 5,0 ghz",
+      "hypothesis": "la nuissance de onzeaine fonctionnent à la fois sur les fréquences d'eux vers gulcat gigares et singles à gulzéro gigares",
+      "wer": 0.6666666666666666
+    },
+    {
+      "clip_id": "026_3dc897c9",
+      "reference": "cette stratégie s'est avérée efficace coupant les approvisionnements militaires et civils vitaux bien que ce blocus ait violé le droit international généralement accepté et codifié par plusieurs accords internationaux des deux derniers siècles",
+      "hypothesis": "cette stratégie s'est avirée efficace coupant les approvisionnements militaire à ces bibliothots en que ce procure s'est violé le droit international j'ai n'arlemment accepté qu'au-dessus par plus heure d'accord d'un national de deux derniers secs",
+      "wer": 0.5757575757575758
+    },
+    {
+      "clip_id": "027_1d952e5b",
+      "reference": "angel 2006 présente l'approche continuum comme une méthode employée pour aider les organisations à obtenir de meilleurs résultats",
+      "hypothesis": "en j'aime demi-six présenter la proche continuum comme une méthode employée pour aider les organisations obtenir de meilleures résultats",
+      "wer": 0.4444444444444444
+    },
+    {
+      "clip_id": "028_d178733b",
+      "reference": "le temps violent est le terme générique pour tout phénomène météorologique dangereux susceptible de causer des dommages de graves bouleversements sociaux ou la perte de vies humaines",
+      "hypothesis": "l'étend violent et le targénérique pour tout fait nos mènes métheurs logiques dangereux susceptibles de causer des dommages de grave bouleversement sociaux ou la perde vie humée",
+      "wer": 0.6296296296296297
+    },
+    {
+      "clip_id": "029_c78aa488",
+      "reference": "il s'agit de l'un des parcs d'attraction les plus connus en afrique du sud et considéré comme le fleuron des parcs nationaux sud-africains sanparks",
+      "hypothesis": "il s'agit de l'un des parts que d'attraction les plus connus en affrique du sud et considèir comme le florent des parts nationales aussi d'african",
+      "wer": 0.375
+    },
+    {
+      "clip_id": "030_4f1689d7",
+      "reference": "les plantes revêtent leur plus belle apparence lorsqu'elles se trouvent dans un environnement naturel alors résistez à la tentation d'en retirer ne serait-ce qu'« une seule »",
+      "hypothesis": "les plans trouvaient leur plus belle apparence lorsqu'elles se trouvent dans un environnement naturel alors résister la tentation dans retirer ne serait-ce qu'une seule",
+      "wer": 0.2692307692307692
+    },
+    {
+      "clip_id": "031_f7afb9d6",
+      "reference": "ils ont des pattes recouvertes d'écailles et pourvues de griffes ils pondent des œufs et marchent sur leurs deux pattes arrière comme des t-rex",
+      "hypothesis": "ils ont des patres couvertés cahiers pour vue du griffy point des oeil marchent sur les deux pattes arrières comme des cherex",
+      "wer": 0.5833333333333334
+    },
+    {
+      "clip_id": "032_3aa3f837",
+      "reference": "depuis la fondation d'asunción en 1537 le paraguay a réussi à conserver une grande partie de son caractère et de son identité autochtones",
+      "hypothesis": "le put la fondation d'azumission en qu'un cent trente-sept il pargoit à un répsien conserver une grande partie de son caractère et de son identité",
+      "wer": 0.4782608695652174
+    },
+    {
+      "clip_id": "033_594f3f37",
+      "reference": "le satellite a été envoyé dans l'espace par une fusée les scientifiques utilisent des télescopes dans l'espace parce que l'atmosphère terrestre déforme une partie de notre lumière et de notre vision",
+      "hypothesis": "le satellite était envoyé dans un espace par une fusée les sentiments que l'utilise était les scoffes dans l'espace parce que l'atmosphère terrestre déforme une partie de notre lumière de notre vision",
+      "wer": 0.3548387096774194
+    },
+    {
+      "clip_id": "034_34021000",
+      "reference": "le choc de réinsertion se produit plus tôt que le choc culturel la phase de lune de miel est moins longue dure plus longtemps et peut être plus grave",
+      "hypothesis": "le chac de reinser son se produit au que le chac eût tiré la face du lune de miel et mon nom dure plus longtemps et peut-être plus d'raffes",
+      "wer": 0.5517241379310345
+    },
+    {
+      "clip_id": "035_8f79c8bc",
+      "reference": "sur certaines routes les grandes entreprises ont leurs propres avions mais sur d'autres routes et pour les petites entreprises il y a eu un problème",
+      "hypothesis": "sur certaines routes les grandes entreprises ont leur part entre les avions mais sur d'autres routes et pour les petites entreprises il y a un lieu en problème",
+      "wer": 0.28
+    },
+    {
+      "clip_id": "036_27cb9cb1",
+      "reference": "le parc national des lacs de plitvice est densément boisé principalement de hêtres d'épicéas et de sapins et présente un mélange de végétation alpine et méditerranéenne",
+      "hypothesis": "le parc national délâque de pide vise et dans ses memboursées principalement des êtres des épices et des sapants et présents à un mélange de végétation impine et",
+      "wer": 0.6923076923076923
+    },
+    {
+      "clip_id": "037_ef2f9dc2",
+      "reference": "la possession massive de voitures entraîne également une plus grande incidence des accidents sur les routes ce qui conduit à l'invention de nouvelles techniques dans le domaine des soins de santé pour soigner les lésions corporelles",
+      "hypothesis": "la possession massive de voiture entraîna également une plus grande incidences des accidents sur les routes ce qui conduit à l'invention de nouvelles techniques dans le domaine des soins de santé pour soigner les lesions corporelles",
+      "wer": 0.1111111111111111
+    },
+    {
+      "clip_id": "038_8cab35dd",
+      "reference": "la tempête subtropicale jerry 10e tempête de la saison des ouragans à porter un nom est apparue ce jour dans l'océan atlantique",
+      "hypothesis": "la tempête subtropicale jéri disait-me tempête de la saison des ouvragants apportés à un nom et t'apparu ce jour dans l'océan Atlantique",
+      "wer": 0.3181818181818182
+    },
+    {
+      "clip_id": "039_6e74df74",
+      "reference": "les photographes ont ensuite pris la place d'une dame âgée qui avait besoin d'aller aux toilettes mendoza a été abattue",
+      "hypothesis": "les photographes ont ensuite pris la place du damn hachier qui avait besoin d'aller au toilette mais nos arts étaient abattues",
+      "wer": 0.5
+    },
+    {
+      "clip_id": "040_8b3d94ed",
+      "reference": "les scènes sont affichées sur les pyramides et les différentes pyramides sont éclairées",
+      "hypothesis": "les scènes sont affichées sur des pierres amides et les différents pierres amides sont éclérées",
+      "wer": 0.5384615384615384
+    },
+    {
+      "clip_id": "041_8460c370",
+      "reference": "martelly a intronisé hier un nouveau conseil électoral provisoire cep composé de neuf membres",
+      "hypothesis": "martélier à un troniser hier à un nouveau conseil électoral prudu soeur c et composé de neuf membres",
+      "wer": 0.6428571428571429
+    },
+    {
+      "clip_id": "042_57a78173",
+      "reference": "ainsi le crayon était un bon ami pour beaucoup de gens lorsqu'il est sorti",
+      "hypothesis": "si le crayon était un bon ami pour beaucoup de gens lorsqu'il est sorti",
+      "wer": 0.07142857142857142
+    },
+    {
+      "clip_id": "043_1cd011ea",
+      "reference": "les annonces régulières dans le métro ne sont faites qu'en catalan mais les perturbations imprévues sont annoncées par un système automatisé dans de nombreuses langues dont l'espagnol l'anglais le français l'arabe et le japonais",
+      "hypothesis": "les annonces réguliers dans le métro de son fête qu'en catalans mais les perturbations imprévues se donnaient par un système automatisé dans de nombreuses langues dont l'espagnol l'anglais le français l'arab et le japonais",
+      "wer": 0.23529411764705882
+    },
+    {
+      "clip_id": "044_c678224c",
+      "reference": "entre 22 h 00 et 23 h 00 mdt les détenus ont allumé un feu dans la cour",
+      "hypothesis": "entre 22 heures et 23 heures immédiés les détenus ont terminé un feu dans le cours",
+      "wer": 0.4444444444444444
+    },
+    {
+      "clip_id": "045_7f989797",
+      "reference": "le sultan marocain a reconstruit la ville sous le nom de daru l-badya et elle a été rebaptisée casablanca par les commerçants espagnols qui y ont établi des comptoirs de négoce",
+      "hypothesis": "le sultan marocain reconstruit la ville sous le nom de dalles baydans et la était robotisée qu'asablanca par les commerçants espagnons qui sont établies des comptoirs de",
+      "wer": 0.41935483870967744
+    },
+    {
+      "clip_id": "046_cd83fa5a",
+      "reference": "le bureau du gouverneur a déclaré que dix-neuf des blessés étaient des officiers de police",
+      "hypothesis": "du bourgernard à déclarer qu'il disait neuf déversait des fichers de police",
+      "wer": 0.7333333333333333
+    },
+    {
+      "clip_id": "047_11be8f56",
+      "reference": "à l'autre bout du spectre l'un se transforme en un individu méconnaissable qui sent qu'il/elle doit changer tout ce que le groupe a créé jusqu'alors et faire les choses à sa manière",
+      "hypothesis": "à l'autre bout du spectre l'un se transforme dans l'individu méconnée salle qui s'enquîle elle doit changer tout ce que le groupe a créé jusqu'alors est fait en aime chose en est à manière",
+      "wer": 0.42424242424242425
+    },
+    {
+      "clip_id": "048_64aac676",
+      "reference": "la finlande est une destination de choix pour la navigation de plaisance. le « pays des mille lacs » compte aussi des milliers d’îles dans les lacs et dans les archipels côtiers",
+      "hypothesis": "de toute une destination de choix pour la navigation de plaisances que pays des mille lacs contre leci des milliers d'îles dans les lacs et dans les archers",
+      "wer": 0.3548387096774194
+    },
+    {
+      "clip_id": "049_b5d4aa4a",
+      "reference": "néanmoins suivez les conseils des autorités obéissez à tous les panneaux et prêtez une attention particulière aux avertissements de sécurité",
+      "hypothesis": "dans moins se fait les conseils des autorités vous baissiez à tous les panouets prit d'une attention particulière aux avertissements de sécurité",
+      "wer": 0.5
+    }
+  ]
+}

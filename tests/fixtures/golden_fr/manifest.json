@@ -1,0 +1,711 @@
+{
+  "_format_version": 1,
+  "dataset": "google/fleurs",
+  "language_config": "fr_fr",
+  "split": "test",
+  "audio_sample_rate": 16000,
+  "count": 50,
+  "seed": 42,
+  "clips": [
+    {
+      "clip_id": "000_907f2718",
+      "reference": "les reportages télévisés montrent de la fumée blanche provenant de l'usine",
+      "audio_filename": "000_907f2718.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "les reportages télévisés montrent de la fumée blanche provenant de l'usine",
+        "raw_transcription": "Les reportages télévisés montrent de la fumée blanche provenant de l'usine.",
+        "gender": 0,
+        "num_samples": 77760,
+        "language": "French",
+        "id": 1778
+      }
+    },
+    {
+      "clip_id": "001_9b80e986",
+      "reference": "évitez de ne pas laisser le tissu surchauffer ce qui peut causer son rétrécissement ou dans les cas extrêmes le brûler",
+      "audio_filename": "001_9b80e986.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "évitez de ne pas laisser le tissu surchauffer ce qui peut causer son rétrécissement ou dans les cas extrêmes le brûler",
+        "raw_transcription": "Évitez de ne pas laisser le tissu surchauffer (ce qui peut causer son rétrécissement ou dans les cas extrêmes, le brûler).",
+        "gender": 1,
+        "num_samples": 169920,
+        "language": "French",
+        "id": 1672
+      }
+    },
+    {
+      "clip_id": "002_b66ef79a",
+      "reference": "il a ensuite été transféré au centre hospitalier addenbrooke's hospital de cambridge",
+      "audio_filename": "002_b66ef79a.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "il a ensuite été transféré au centre hospitalier addenbrooke's hospital de cambridge",
+        "raw_transcription": "Il a ensuite été transféré au centre hospitalier Addenbrooke's Hospital de Cambridge.",
+        "gender": 0,
+        "num_samples": 107520,
+        "language": "French",
+        "id": 1953
+      }
+    },
+    {
+      "clip_id": "003_62ad9a9c",
+      "reference": "giancarlo fisichella a perdu le contrôle de sa voiture et a terminé la course peu après le démarrage",
+      "audio_filename": "003_62ad9a9c.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "giancarlo fisichella a perdu le contrôle de sa voiture et a terminé la course peu après le démarrage",
+        "raw_transcription": "Giancarlo Fisichella a perdu le contrôle de sa voiture et a terminé la course peu après le démarrage.",
+        "gender": 1,
+        "num_samples": 100800,
+        "language": "French",
+        "id": 1853
+      }
+    },
+    {
+      "clip_id": "004_efbc2c1d",
+      "reference": "tous les noms suivis du mot sie qui signifie vous commencent toujours par une majuscule même au milieu d'une phrase",
+      "audio_filename": "004_efbc2c1d.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "tous les noms suivis du mot sie qui signifie vous commencent toujours par une majuscule même au milieu d'une phrase",
+        "raw_transcription": "Tous les noms, suivis du mot Sie qui signifie vous, commencent toujours par une majuscule, même au milieu d’une phrase.",
+        "gender": 0,
+        "num_samples": 155520,
+        "language": "French",
+        "id": 1675
+      }
+    },
+    {
+      "clip_id": "005_da2b54b6",
+      "reference": "la corrélation entre la pathologie du cerveau et le comportement soutient les scientifiques dans leurs recherches",
+      "audio_filename": "005_da2b54b6.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "la corrélation entre la pathologie du cerveau et le comportement soutient les scientifiques dans leurs recherches",
+        "raw_transcription": "La corrélation entre la pathologie du cerveau et le comportement soutient les scientifiques dans leurs recherches.",
+        "gender": 0,
+        "num_samples": 96960,
+        "language": "French",
+        "id": 1821
+      }
+    },
+    {
+      "clip_id": "006_2f5b3b4e",
+      "reference": "il attaquait également tout ce qui entrait dans l'eau même un dinosaure géant tel qu'un t rex n'était pas de taille contre lui",
+      "audio_filename": "006_2f5b3b4e.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "il attaquait également tout ce qui entrait dans l'eau même un dinosaure géant tel qu'un t rex n'était pas de taille contre lui",
+        "raw_transcription": "Il attaquait également tout ce qui entrait dans l'eau ; même un dinosaure géant tel qu'un T. rex n'était pas de taille contre lui.",
+        "gender": 0,
+        "num_samples": 109440,
+        "language": "French",
+        "id": 1738
+      }
+    },
+    {
+      "clip_id": "007_1d7c5754",
+      "reference": "madagascar est de loin le plus grand pays et même un continent à lui tout seul s'agissant de faune",
+      "audio_filename": "007_1d7c5754.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "madagascar est de loin le plus grand pays et même un continent à lui tout seul s'agissant de faune",
+        "raw_transcription": "Madagascar est de loin le plus grand pays, et même un continent à lui tout seul, s'agissant de faune.",
+        "gender": 0,
+        "num_samples": 98880,
+        "language": "French",
+        "id": 1781
+      }
+    },
+    {
+      "clip_id": "008_efcc86e9",
+      "reference": "la fédération américaine de gymnastique soutient la lettre du comité olympique des états-unis et accepte la nécessité absolue de la famille olympique de promouvoir un environnement sûr pour tous nos athlètes",
+      "audio_filename": "008_efcc86e9.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "la fédération américaine de gymnastique soutient la lettre du comité olympique des états-unis et accepte la nécessité absolue de la famille olympique de promouvoir un environnement sûr pour tous nos athlètes",
+        "raw_transcription": "La Fédération américaine de gymnastique soutient la lettre du Comité olympique des États-Unis et accepte la nécessité absolue de la famille olympique de promouvoir un environnement sûr pour tous nos athlètes.",
+        "gender": 0,
+        "num_samples": 235200,
+        "language": "French",
+        "id": 1788
+      }
+    },
+    {
+      "clip_id": "009_e88242fa",
+      "reference": "de manière générale deux comportements peuvent émerger lorsqu'un manager devient le chef d'anciens collègues. d'une des extrémités du spectre étant d'essayer de rester « le bon copain » ou la bonne copine",
+      "audio_filename": "009_e88242fa.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "de manière générale deux comportements peuvent émerger lorsqu'un manager devient le chef d'anciens collègues. d'une des extrémités du spectre étant d'essayer de rester « le bon copain » ou la bonne copine",
+        "raw_transcription": "De manière générale, deux comportements peuvent émerger lorsqu'un manager devient le chef d'anciens collègues. D'une des extrémités du spectre étant d'essayer de rester « le bon copain » (ou la bonne copine).",
+        "gender": 0,
+        "num_samples": 238080,
+        "language": "French",
+        "id": 1667
+      }
+    },
+    {
+      "clip_id": "010_29bded50",
+      "reference": "des chercheurs de l'université de princeton aux états-unis et de l'université d'uppsala en suède ont indiqué que la nouvelle espèce avait évolué en seulement deux générations bien que ce processus ait été estimé beaucoup plus long suite à la reproduction entre un pinson de darwin endémique geospiza fortis et le pinson immigrant à bec conique geospiza conirostris",
+      "audio_filename": "010_29bded50.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "des chercheurs de l'université de princeton aux états-unis et de l'université d'uppsala en suède ont indiqué que la nouvelle espèce avait évolué en seulement deux générations bien que ce processus ait été estimé beaucoup plus long suite à la reproduction entre un pinson de darwin endémique geospiza fortis et le pinson immigrant à bec conique geospiza conirostris",
+        "raw_transcription": "Des chercheurs de l'université de Princeton aux États-Unis et de l'université d'Uppsala en Suède ont indiqué que la nouvelle espèce avait évolué en seulement deux générations, bien que ce processus ait été estimé beaucoup plus long, suite à la reproduction entre un pinson de Darwin endémique, Geospiza fortis, et le pinson immigrant à bec conique, Geospiza conirostris.",
+        "gender": 0,
+        "num_samples": 379200,
+        "language": "French",
+        "id": 1735
+      }
+    },
+    {
+      "clip_id": "011_62ad9a9c",
+      "reference": "giancarlo fisichella a perdu le contrôle de sa voiture et a terminé la course peu après le démarrage",
+      "audio_filename": "011_62ad9a9c.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "giancarlo fisichella a perdu le contrôle de sa voiture et a terminé la course peu après le démarrage",
+        "raw_transcription": "Giancarlo Fisichella a perdu le contrôle de sa voiture et a terminé la course peu après le démarrage.",
+        "gender": 0,
+        "num_samples": 124800,
+        "language": "French",
+        "id": 1853
+      }
+    },
+    {
+      "clip_id": "012_29bded50",
+      "reference": "des chercheurs de l'université de princeton aux états-unis et de l'université d'uppsala en suède ont indiqué que la nouvelle espèce avait évolué en seulement deux générations bien que ce processus ait été estimé beaucoup plus long suite à la reproduction entre un pinson de darwin endémique geospiza fortis et le pinson immigrant à bec conique geospiza conirostris",
+      "audio_filename": "012_29bded50.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "des chercheurs de l'université de princeton aux états-unis et de l'université d'uppsala en suède ont indiqué que la nouvelle espèce avait évolué en seulement deux générations bien que ce processus ait été estimé beaucoup plus long suite à la reproduction entre un pinson de darwin endémique geospiza fortis et le pinson immigrant à bec conique geospiza conirostris",
+        "raw_transcription": "Des chercheurs de l'université de Princeton aux États-Unis et de l'université d'Uppsala en Suède ont indiqué que la nouvelle espèce avait évolué en seulement deux générations, bien que ce processus ait été estimé beaucoup plus long, suite à la reproduction entre un pinson de Darwin endémique, Geospiza fortis, et le pinson immigrant à bec conique, Geospiza conirostris.",
+        "gender": 0,
+        "num_samples": 444480,
+        "language": "French",
+        "id": 1735
+      }
+    },
+    {
+      "clip_id": "013_b66ef79a",
+      "reference": "il a ensuite été transféré au centre hospitalier addenbrooke's hospital de cambridge",
+      "audio_filename": "013_b66ef79a.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "il a ensuite été transféré au centre hospitalier addenbrooke's hospital de cambridge",
+        "raw_transcription": "Il a ensuite été transféré au centre hospitalier Addenbrooke's Hospital de Cambridge.",
+        "gender": 0,
+        "num_samples": 159360,
+        "language": "French",
+        "id": 1953
+      }
+    },
+    {
+      "clip_id": "014_654c0a65",
+      "reference": "construite par les égyptiens au cours du troisième millénaire avant j-c la grande pyramide est l'une des nombreuses structures géantes érigées en l'honneur des pharaons décédés",
+      "audio_filename": "014_654c0a65.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "construite par les égyptiens au cours du troisième millénaire avant j-c la grande pyramide est l'une des nombreuses structures géantes érigées en l'honneur des pharaons décédés",
+        "raw_transcription": "Construite par les Égyptiens au cours du troisième millénaire avant J-C, la Grande Pyramide est l'une des nombreuses structures géantes érigées en l'honneur des pharaons décédés.",
+        "gender": 1,
+        "num_samples": 153600,
+        "language": "French",
+        "id": 1769
+      }
+    },
+    {
+      "clip_id": "015_3c983a42",
+      "reference": "ils proposent généralement des offres spéciales de plats de boissons et de divertissements afin de maintenir la bonne humeur des invités et de les garder sur place",
+      "audio_filename": "015_3c983a42.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "ils proposent généralement des offres spéciales de plats de boissons et de divertissements afin de maintenir la bonne humeur des invités et de les garder sur place",
+        "raw_transcription": "Ils proposent généralement des offres spéciales de plats, de boissons et de divertissements afin de maintenir la bonne humeur des invités et de les garder sur place.",
+        "gender": 0,
+        "num_samples": 158400,
+        "language": "French",
+        "id": 1920
+      }
+    },
+    {
+      "clip_id": "016_5122a074",
+      "reference": "d'après le u.s. corps of engineers une pluviométrie de 6 pouces pourrait ouvrir une brèche dans les digues précédemment endommagées",
+      "audio_filename": "016_5122a074.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "d'après le u.s. corps of engineers une pluviométrie de 6 pouces pourrait ouvrir une brèche dans les digues précédemment endommagées",
+        "raw_transcription": "D’après le U.S. Corps of Engineers, une pluviométrie de 6 pouces pourrait ouvrir une brèche dans les digues précédemment endommagées.",
+        "gender": 1,
+        "num_samples": 115200,
+        "language": "French",
+        "id": 2007
+      }
+    },
+    {
+      "clip_id": "017_617760fe",
+      "reference": "tout comme la lune exerce une traction sur la terre provoquant des marées la voie lactée exerce une force sur la galaxie du sagittaire",
+      "audio_filename": "017_617760fe.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "tout comme la lune exerce une traction sur la terre provoquant des marées la voie lactée exerce une force sur la galaxie du sagittaire",
+        "raw_transcription": "Tout comme la lune exerce une traction sur la terre, provoquant des marées, la Voie lactée exerce une force sur la galaxie du Sagittaire.",
+        "gender": 1,
+        "num_samples": 112320,
+        "language": "French",
+        "id": 1763
+      }
+    },
+    {
+      "clip_id": "018_695831bf",
+      "reference": "pour les springboks ce fut la fin d'une série de cinq défaites",
+      "audio_filename": "018_695831bf.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "pour les springboks ce fut la fin d'une série de cinq défaites",
+        "raw_transcription": "Pour les Springboks, ce fut la fin d'une série de cinq défaites.",
+        "gender": 0,
+        "num_samples": 62400,
+        "language": "French",
+        "id": 1978
+      }
+    },
+    {
+      "clip_id": "019_85ac48b7",
+      "reference": "les gens écrivent maintenant des messages sur des écrans d'ordinateur sans jamais avoir à s'approcher d'un taille-crayon",
+      "audio_filename": "019_85ac48b7.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "les gens écrivent maintenant des messages sur des écrans d'ordinateur sans jamais avoir à s'approcher d'un taille-crayon",
+        "raw_transcription": "Les gens écrivent maintenant des messages sur des écrans d'ordinateur, sans jamais avoir à s'approcher d'un taille-crayon.",
+        "gender": 0,
+        "num_samples": 167040,
+        "language": "French",
+        "id": 1820
+      }
+    },
+    {
+      "clip_id": "020_c5fe70eb",
+      "reference": "mais situé dans les « tropiques élevées » à seulement quelques degrés au nord de l'équateur il faudra vous adapter à la chaleur toujours et à un fort rayonnement du soleil quand le ciel est dégagé ce qui est plus rare",
+      "audio_filename": "020_c5fe70eb.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "mais situé dans les « tropiques élevées » à seulement quelques degrés au nord de l'équateur il faudra vous adapter à la chaleur toujours et à un fort rayonnement du soleil quand le ciel est dégagé ce qui est plus rare",
+        "raw_transcription": "Mais, situé dans les « tropiques élevées » à seulement quelques degrés au nord de l'équateur, il faudra vous adapter à la chaleur (toujours) et à un fort rayonnement du soleil (quand le ciel est dégagé, ce qui est plus rare).",
+        "gender": 1,
+        "num_samples": 198720,
+        "language": "French",
+        "id": 1973
+      }
+    },
+    {
+      "clip_id": "021_a629debd",
+      "reference": "dans un carrosse ils sont rentrés à paris entourés d'une foule de gens qui hurlent et crient des menaces contre le roi et la reine",
+      "audio_filename": "021_a629debd.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "dans un carrosse ils sont rentrés à paris entourés d'une foule de gens qui hurlent et crient des menaces contre le roi et la reine",
+        "raw_transcription": "Dans un carrosse, ils sont rentrés à Paris entourés d’une foule de gens qui hurlent et crient des menaces contre le roi et la reine.",
+        "gender": 0,
+        "num_samples": 100800,
+        "language": "French",
+        "id": 1845
+      }
+    },
+    {
+      "clip_id": "022_390f8a17",
+      "reference": "par exemple des étudiants de l'école bennet en caroline du nord conçoivent chaque année un site web consacré à leur visite de la capitale de l'état chaque année le site est remis à jour mais les anciennes versions sont conservées en ligne pour servir d'album",
+      "audio_filename": "022_390f8a17.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "par exemple des étudiants de l'école bennet en caroline du nord conçoivent chaque année un site web consacré à leur visite de la capitale de l'état chaque année le site est remis à jour mais les anciennes versions sont conservées en ligne pour servir d'album",
+        "raw_transcription": "Par exemple, des étudiants de l'école Bennet en Caroline du Nord conçoivent chaque année un site web consacré à leur visite de la capitale de l'État. Chaque année, le site est remis à jour, mais les anciennes versions sont conservées en ligne pour servir d'album.",
+        "gender": 0,
+        "num_samples": 208320,
+        "language": "French",
+        "id": 1729
+      }
+    },
+    {
+      "clip_id": "023_013914ac",
+      "reference": "il a qualifié les rumeurs de « bavardages et de bêtises politiques »",
+      "audio_filename": "023_013914ac.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "il a qualifié les rumeurs de « bavardages et de bêtises politiques »",
+        "raw_transcription": "Il a qualifié les rumeurs de « bavardages et de bêtises politiques ».",
+        "gender": 0,
+        "num_samples": 71040,
+        "language": "French",
+        "id": 1957
+      }
+    },
+    {
+      "clip_id": "024_41f9f52c",
+      "reference": "les ressources végétales les plus facilement accessibles seraient les protéines contenues dans les feuilles et les légumineuses mais celles-ci sont difficiles à digérer pour des primates comme nous à moins d'être cuites",
+      "audio_filename": "024_41f9f52c.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "les ressources végétales les plus facilement accessibles seraient les protéines contenues dans les feuilles et les légumineuses mais celles-ci sont difficiles à digérer pour des primates comme nous à moins d'être cuites",
+        "raw_transcription": "Les ressources végétales les plus facilement accessibles seraient les protéines contenues dans les feuilles et les légumineuses, mais celles-ci sont difficiles à digérer pour des primates comme nous, à moins d'être cuites.",
+        "gender": 0,
+        "num_samples": 206400,
+        "language": "French",
+        "id": 2009
+      }
+    },
+    {
+      "clip_id": "025_2faa914f",
+      "reference": "la norme 802.11n fonctionne à la fois sur les fréquences 2,4 ghz et 5,0 ghz",
+      "audio_filename": "025_2faa914f.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "la norme 802.11n fonctionne à la fois sur les fréquences 2,4 ghz et 5,0 ghz",
+        "raw_transcription": "La norme 802.11n fonctionne à la fois sur les fréquences 2,4 GHz et 5,0 GHz.",
+        "gender": 1,
+        "num_samples": 134400,
+        "language": "French",
+        "id": 1811
+      }
+    },
+    {
+      "clip_id": "026_3dc897c9",
+      "reference": "cette stratégie s'est avérée efficace coupant les approvisionnements militaires et civils vitaux bien que ce blocus ait violé le droit international généralement accepté et codifié par plusieurs accords internationaux des deux derniers siècles",
+      "audio_filename": "026_3dc897c9.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "cette stratégie s'est avérée efficace coupant les approvisionnements militaires et civils vitaux bien que ce blocus ait violé le droit international généralement accepté et codifié par plusieurs accords internationaux des deux derniers siècles",
+        "raw_transcription": "Cette stratégie s'est avérée efficace, coupant les approvisionnements militaires et civils vitaux, bien que ce blocus ait violé le droit international généralement accepté et codifié par plusieurs accords internationaux des deux derniers siècles.",
+        "gender": 0,
+        "num_samples": 209280,
+        "language": "French",
+        "id": 1923
+      }
+    },
+    {
+      "clip_id": "027_1d952e5b",
+      "reference": "angel 2006 présente l'approche continuum comme une méthode employée pour aider les organisations à obtenir de meilleurs résultats",
+      "audio_filename": "027_1d952e5b.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "angel 2006 présente l'approche continuum comme une méthode employée pour aider les organisations à obtenir de meilleurs résultats",
+        "raw_transcription": "Angel (2006) présente l'approche Continuum comme une méthode employée pour aider les organisations à obtenir de meilleurs résultats.",
+        "gender": 1,
+        "num_samples": 132480,
+        "language": "French",
+        "id": 1927
+      }
+    },
+    {
+      "clip_id": "028_d178733b",
+      "reference": "le temps violent est le terme générique pour tout phénomène météorologique dangereux susceptible de causer des dommages de graves bouleversements sociaux ou la perte de vies humaines",
+      "audio_filename": "028_d178733b.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "le temps violent est le terme générique pour tout phénomène météorologique dangereux susceptible de causer des dommages de graves bouleversements sociaux ou la perte de vies humaines",
+        "raw_transcription": "Le temps violent est le terme générique pour tout phénomène météorologique dangereux susceptible de causer des dommages, de graves bouleversements sociaux ou la perte de vies humaines.",
+        "gender": 1,
+        "num_samples": 178560,
+        "language": "French",
+        "id": 1719
+      }
+    },
+    {
+      "clip_id": "029_c78aa488",
+      "reference": "il s'agit de l'un des parcs d'attraction les plus connus en afrique du sud et considéré comme le fleuron des parcs nationaux sud-africains sanparks",
+      "audio_filename": "029_c78aa488.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "il s'agit de l'un des parcs d'attraction les plus connus en afrique du sud et considéré comme le fleuron des parcs nationaux sud-africains sanparks",
+        "raw_transcription": "Il s'agit de l'un des parcs d'attraction les plus connus en Afrique du Sud et considéré comme le fleuron des parcs Nationaux sud-africains (SANParks).",
+        "gender": 0,
+        "num_samples": 120000,
+        "language": "French",
+        "id": 1707
+      }
+    },
+    {
+      "clip_id": "030_4f1689d7",
+      "reference": "les plantes revêtent leur plus belle apparence lorsqu'elles se trouvent dans un environnement naturel alors résistez à la tentation d'en retirer ne serait-ce qu'« une seule »",
+      "audio_filename": "030_4f1689d7.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "les plantes revêtent leur plus belle apparence lorsqu'elles se trouvent dans un environnement naturel alors résistez à la tentation d'en retirer ne serait-ce qu'« une seule »",
+        "raw_transcription": "Les plantes revêtent leur plus belle apparence lorsqu'elles se trouvent dans un environnement naturel, alors résistez à la tentation d'en retirer ne serait-ce qu'« une seule ».",
+        "gender": 0,
+        "num_samples": 176640,
+        "language": "French",
+        "id": 1745
+      }
+    },
+    {
+      "clip_id": "031_f7afb9d6",
+      "reference": "ils ont des pattes recouvertes d'écailles et pourvues de griffes ils pondent des œufs et marchent sur leurs deux pattes arrière comme des t-rex",
+      "audio_filename": "031_f7afb9d6.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "ils ont des pattes recouvertes d'écailles et pourvues de griffes ils pondent des œufs et marchent sur leurs deux pattes arrière comme des t-rex",
+        "raw_transcription": "Ils ont des pattes recouvertes d'écailles et pourvues de griffes, ils pondent des œufs et marchent sur leurs deux pattes arrière comme des T-Rex.",
+        "gender": 1,
+        "num_samples": 117120,
+        "language": "French",
+        "id": 1998
+      }
+    },
+    {
+      "clip_id": "032_3aa3f837",
+      "reference": "depuis la fondation d'asunción en 1537 le paraguay a réussi à conserver une grande partie de son caractère et de son identité autochtones",
+      "audio_filename": "032_3aa3f837.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "depuis la fondation d'asunción en 1537 le paraguay a réussi à conserver une grande partie de son caractère et de son identité autochtones",
+        "raw_transcription": "Depuis la fondation d'Asunción en 1537, le Paraguay a réussi à conserver une grande partie de son caractère et de son identité autochtones.",
+        "gender": 0,
+        "num_samples": 159360,
+        "language": "French",
+        "id": 1765
+      }
+    },
+    {
+      "clip_id": "033_594f3f37",
+      "reference": "le satellite a été envoyé dans l'espace par une fusée les scientifiques utilisent des télescopes dans l'espace parce que l'atmosphère terrestre déforme une partie de notre lumière et de notre vision",
+      "audio_filename": "033_594f3f37.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "le satellite a été envoyé dans l'espace par une fusée les scientifiques utilisent des télescopes dans l'espace parce que l'atmosphère terrestre déforme une partie de notre lumière et de notre vision",
+        "raw_transcription": "Le satellite a été envoyé dans l'espace par une fusée. Les scientifiques utilisent des télescopes dans l'espace parce que l'atmosphère terrestre déforme une partie de notre lumière et de notre vision.",
+        "gender": 0,
+        "num_samples": 173760,
+        "language": "French",
+        "id": 1714
+      }
+    },
+    {
+      "clip_id": "034_34021000",
+      "reference": "le choc de réinsertion se produit plus tôt que le choc culturel la phase de lune de miel est moins longue dure plus longtemps et peut être plus grave",
+      "audio_filename": "034_34021000.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "le choc de réinsertion se produit plus tôt que le choc culturel la phase de lune de miel est moins longue dure plus longtemps et peut être plus grave",
+        "raw_transcription": "Le choc de réinsertion se produit plus tôt que le choc culturel (la phase de lune de miel est moins longue), dure plus longtemps et peut être plus grave.",
+        "gender": 1,
+        "num_samples": 141120,
+        "language": "French",
+        "id": 1888
+      }
+    },
+    {
+      "clip_id": "035_8f79c8bc",
+      "reference": "sur certaines routes les grandes entreprises ont leurs propres avions mais sur d'autres routes et pour les petites entreprises il y a eu un problème",
+      "audio_filename": "035_8f79c8bc.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "sur certaines routes les grandes entreprises ont leurs propres avions mais sur d'autres routes et pour les petites entreprises il y a eu un problème",
+        "raw_transcription": "Sur certaines routes, les grandes entreprises ont leurs propres avions, mais sur d’autres routes et pour les petites entreprises, il y a eu un problème.",
+        "gender": 0,
+        "num_samples": 130560,
+        "language": "French",
+        "id": 1691
+      }
+    },
+    {
+      "clip_id": "036_27cb9cb1",
+      "reference": "le parc national des lacs de plitvice est densément boisé principalement de hêtres d'épicéas et de sapins et présente un mélange de végétation alpine et méditerranéenne",
+      "audio_filename": "036_27cb9cb1.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "le parc national des lacs de plitvice est densément boisé principalement de hêtres d'épicéas et de sapins et présente un mélange de végétation alpine et méditerranéenne",
+        "raw_transcription": "Le parc national des lacs de Plitvice est densément boisé, principalement de hêtres, d'épicéas et de sapins, et présente un mélange de végétation alpine et méditerranéenne.",
+        "gender": 0,
+        "num_samples": 184320,
+        "language": "French",
+        "id": 1831
+      }
+    },
+    {
+      "clip_id": "037_ef2f9dc2",
+      "reference": "la possession massive de voitures entraîne également une plus grande incidence des accidents sur les routes ce qui conduit à l'invention de nouvelles techniques dans le domaine des soins de santé pour soigner les lésions corporelles",
+      "audio_filename": "037_ef2f9dc2.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "la possession massive de voitures entraîne également une plus grande incidence des accidents sur les routes ce qui conduit à l'invention de nouvelles techniques dans le domaine des soins de santé pour soigner les lésions corporelles",
+        "raw_transcription": "La possession massive de voitures entraîne également une plus grande incidence des accidents sur les routes, ce qui conduit à l’invention de nouvelles techniques dans le domaine des soins de santé pour soigner les lésions corporelles.",
+        "gender": 0,
+        "num_samples": 202560,
+        "language": "French",
+        "id": 1984
+      }
+    },
+    {
+      "clip_id": "038_8cab35dd",
+      "reference": "la tempête subtropicale jerry 10e tempête de la saison des ouragans à porter un nom est apparue ce jour dans l'océan atlantique",
+      "audio_filename": "038_8cab35dd.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "la tempête subtropicale jerry 10e tempête de la saison des ouragans à porter un nom est apparue ce jour dans l'océan atlantique",
+        "raw_transcription": "La tempête subtropicale Jerry, 10ème tempête de la saison des ouragans à porter un nom, est apparue ce jour dans l'océan Atlantique.",
+        "gender": 0,
+        "num_samples": 194880,
+        "language": "French",
+        "id": 1993
+      }
+    },
+    {
+      "clip_id": "039_6e74df74",
+      "reference": "les photographes ont ensuite pris la place d'une dame âgée qui avait besoin d'aller aux toilettes mendoza a été abattue",
+      "audio_filename": "039_6e74df74.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "les photographes ont ensuite pris la place d'une dame âgée qui avait besoin d'aller aux toilettes mendoza a été abattue",
+        "raw_transcription": "Les photographes ont ensuite pris la place d'une dame âgée qui avait besoin d'aller aux toilettes. Mendoza a été abattue.",
+        "gender": 0,
+        "num_samples": 112320,
+        "language": "French",
+        "id": 1761
+      }
+    },
+    {
+      "clip_id": "040_8b3d94ed",
+      "reference": "les scènes sont affichées sur les pyramides et les différentes pyramides sont éclairées",
+      "audio_filename": "040_8b3d94ed.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "les scènes sont affichées sur les pyramides et les différentes pyramides sont éclairées",
+        "raw_transcription": "Les scènes sont affichées sur les pyramides et les différentes pyramides sont éclairées.",
+        "gender": 0,
+        "num_samples": 159360,
+        "language": "French",
+        "id": 1870
+      }
+    },
+    {
+      "clip_id": "041_8460c370",
+      "reference": "martelly a intronisé hier un nouveau conseil électoral provisoire cep composé de neuf membres",
+      "audio_filename": "041_8460c370.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "martelly a intronisé hier un nouveau conseil électoral provisoire cep composé de neuf membres",
+        "raw_transcription": "Martelly a intronisé hier un nouveau Conseil électoral provisoire (CEP) composé de neuf membres.",
+        "gender": 1,
+        "num_samples": 91200,
+        "language": "French",
+        "id": 1703
+      }
+    },
+    {
+      "clip_id": "042_57a78173",
+      "reference": "ainsi le crayon était un bon ami pour beaucoup de gens lorsqu'il est sorti",
+      "audio_filename": "042_57a78173.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "ainsi le crayon était un bon ami pour beaucoup de gens lorsqu'il est sorti",
+        "raw_transcription": "Ainsi, le crayon était un bon ami pour beaucoup de gens lorsqu’il est sorti.",
+        "gender": 1,
+        "num_samples": 94080,
+        "language": "French",
+        "id": 1880
+      }
+    },
+    {
+      "clip_id": "043_1cd011ea",
+      "reference": "les annonces régulières dans le métro ne sont faites qu'en catalan mais les perturbations imprévues sont annoncées par un système automatisé dans de nombreuses langues dont l'espagnol l'anglais le français l'arabe et le japonais",
+      "audio_filename": "043_1cd011ea.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "les annonces régulières dans le métro ne sont faites qu'en catalan mais les perturbations imprévues sont annoncées par un système automatisé dans de nombreuses langues dont l'espagnol l'anglais le français l'arabe et le japonais",
+        "raw_transcription": "Les annonces régulières dans le métro ne sont faites qu'en catalan, mais les perturbations imprévues sont annoncées par un système automatisé dans de nombreuses langues, dont l'espagnol, l'anglais, le français, l'arabe et le japonais.",
+        "gender": 0,
+        "num_samples": 242880,
+        "language": "French",
+        "id": 1715
+      }
+    },
+    {
+      "clip_id": "044_c678224c",
+      "reference": "entre 22 h 00 et 23 h 00 mdt les détenus ont allumé un feu dans la cour",
+      "audio_filename": "044_c678224c.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "entre 22 h 00 et 23 h 00 mdt les détenus ont allumé un feu dans la cour",
+        "raw_transcription": "Entre 22 h 00 et 23 h 00 MDT, les détenus ont allumé un feu dans la cour.",
+        "gender": 0,
+        "num_samples": 91200,
+        "language": "French",
+        "id": 1885
+      }
+    },
+    {
+      "clip_id": "045_7f989797",
+      "reference": "le sultan marocain a reconstruit la ville sous le nom de daru l-badya et elle a été rebaptisée casablanca par les commerçants espagnols qui y ont établi des comptoirs de négoce",
+      "audio_filename": "045_7f989797.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "le sultan marocain a reconstruit la ville sous le nom de daru l-badya et elle a été rebaptisée casablanca par les commerçants espagnols qui y ont établi des comptoirs de négoce",
+        "raw_transcription": "Le sultan marocain a reconstruit la ville sous le nom de Daru l-Badya, et elle a été rebaptisée Casablanca par les commerçants espagnols qui y ont établi des comptoirs de négoce.",
+        "gender": 0,
+        "num_samples": 184320,
+        "language": "French",
+        "id": 1822
+      }
+    },
+    {
+      "clip_id": "046_cd83fa5a",
+      "reference": "le bureau du gouverneur a déclaré que dix-neuf des blessés étaient des officiers de police",
+      "audio_filename": "046_cd83fa5a.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "le bureau du gouverneur a déclaré que dix-neuf des blessés étaient des officiers de police",
+        "raw_transcription": "Le bureau du gouverneur a déclaré que dix-neuf des blessés étaient des officiers de police.",
+        "gender": 1,
+        "num_samples": 73920,
+        "language": "French",
+        "id": 1860
+      }
+    },
+    {
+      "clip_id": "047_11be8f56",
+      "reference": "à l'autre bout du spectre l'un se transforme en un individu méconnaissable qui sent qu'il/elle doit changer tout ce que le groupe a créé jusqu'alors et faire les choses à sa manière",
+      "audio_filename": "047_11be8f56.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "à l'autre bout du spectre l'un se transforme en un individu méconnaissable qui sent qu'il/elle doit changer tout ce que le groupe a créé jusqu'alors et faire les choses à sa manière",
+        "raw_transcription": "À l'autre bout du spectre, l'un se transforme en un individu méconnaissable qui sent qu'il/elle doit changer tout ce que le groupe a créé jusqu'alors et faire les choses à sa manière.",
+        "gender": 0,
+        "num_samples": 177600,
+        "language": "French",
+        "id": 1868
+      }
+    },
+    {
+      "clip_id": "048_64aac676",
+      "reference": "la finlande est une destination de choix pour la navigation de plaisance. le « pays des mille lacs » compte aussi des milliers d’îles dans les lacs et dans les archipels côtiers",
+      "audio_filename": "048_64aac676.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "la finlande est une destination de choix pour la navigation de plaisance. le « pays des mille lacs » compte aussi des milliers d’îles dans les lacs et dans les archipels côtiers",
+        "raw_transcription": "La Finlande est une destination de choix pour la navigation de plaisance. Le « Pays des mille lacs » compte aussi des milliers d’îles, dans les lacs et dans les archipels côtiers.",
+        "gender": 1,
+        "num_samples": 147840,
+        "language": "French",
+        "id": 1856
+      }
+    },
+    {
+      "clip_id": "049_b5d4aa4a",
+      "reference": "néanmoins suivez les conseils des autorités obéissez à tous les panneaux et prêtez une attention particulière aux avertissements de sécurité",
+      "audio_filename": "049_b5d4aa4a.wav",
+      "provenance": {
+        "speaker_id": "",
+        "transcription": "néanmoins suivez les conseils des autorités obéissez à tous les panneaux et prêtez une attention particulière aux avertissements de sécurité",
+        "raw_transcription": "Néanmoins, suivez les conseils des autorités, obéissez à tous les panneaux et prêtez une attention particulière aux avertissements de sécurité.",
+        "gender": 0,
+        "num_samples": 115200,
+        "language": "French",
+        "id": 1959
+      }
+    }
+  ]
+}

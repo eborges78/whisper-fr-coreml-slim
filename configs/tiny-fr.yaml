@@ -1,0 +1,76 @@
+# Hyperparameters for fine-tuning `openai/whisper-tiny` on Multilingual
+# LibriSpeech French. Values adapted from Bofeng Huang's recipe (medium
+# FR fine-tune) down to tiny size with cosine decay swapped for linear
+# because tiny converges much faster (~3-4 epochs vs medium's 10+).
+#
+# Dataset rationale: Mozilla pulled Common Voice off HuggingFace in
+# October 2025. We switch to Multilingual LibriSpeech (Facebook 2020)
+# which is parquet-native, ~1 100 h of clean French audiobook reads,
+# and excellent substrate for fine-tuning a TTS-validator (the consumer
+# of our model is itself read-aloud TTS audio — same distribution).
+#
+# Reference: https://medium.com/@bofenghuang7/what-i-learned-from-whisper-fine-tuning-event-2a68dab1862
+
+base_model: openai/whisper-tiny
+target_language: fr
+target_task: transcribe
+output_hf_repo: eborges78/whisper-tiny-french
+
+dataset:
+  name: facebook/multilingual_librispeech
+  config: french
+  split_train: "train"
+  split_eval: "test"
+  # `--smoke` swaps to this much smaller pre-built MLS subset (~1 h of
+  # audio, a few hundred clips). Lets us validate the wiring end-to-end
+  # in ~5 min instead of downloading the full ~50 GB train split.
+  smoke_split_train: "1_hours"
+  # MLS schema exposes the transcription as `transcript` (not `sentence`).
+  transcript_column: transcript
+  # 30 h of audio is enough for tiny — beyond that we see overfitting on
+  # the speaker distribution. Bofeng's medium recipe uses 2 200 h across
+  # multiple corpora; we deliberately stay smaller for tiny's capacity.
+  max_train_hours: 30
+  sampling_rate: 16000
+
+training:
+  num_train_epochs: 4
+  per_device_train_batch_size: 32
+  per_device_eval_batch_size: 16
+  gradient_accumulation_steps: 1
+  learning_rate: 1.0e-5
+  warmup_steps: 500
+  lr_scheduler_type: linear
+  # Mixed-precision: fp16 on CUDA, off on Apple MPS until PyTorch
+  # ≥ 2.8 (current pin is 2.5.0; the MPS grad scaler errors out
+  # before then). Keep fp16 off here so a Mac smoke run succeeds;
+  # CUDA users can override via `--fp16` in the CLI when we add it.
+  fp16: false
+  predict_with_generate: true
+  generation_max_length: 225
+  eval_strategy: steps
+  eval_steps: 500
+  save_strategy: steps
+  save_steps: 500
+  save_total_limit: 2
+  load_best_model_at_end: true
+  metric_for_best_model: wer
+  greater_is_better: false
+  logging_steps: 50
+  report_to: none             # set to "wandb" if you wire credentials
+
+augmentation:
+  # Reverb + noise help generalise to the kind of audio Supertonic V2
+  # emits at the consumer end (compressed, post-processed). Disable
+  # both to reproduce the upstream Common Voice WER number for sanity.
+  spec_augment: true
+  time_mask_param: 30
+  freq_mask_param: 27
+
+quality_gate:
+  # Reject the fine-tune if it doesn't beat the baseline multilingual
+  # tiny by at least this margin on the eval split. Hard fail in CI
+  # so a botched run never lands in production.
+  baseline_multilingual_tiny_wer: 0.50
+  target_wer_max: 0.20
+  required_delta: 0.30

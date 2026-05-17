@@ -1,0 +1,66 @@
+# MLX fine-tune config for Whisper-tiny French.
+#
+# Use this with `pipelines/finetune_mlx.py`, the Mac-native path.
+# The HF/PyTorch path in `pipelines/finetune.py` is broken on M1 Pro
+# (MPS backward bug, torch 2.5) — keep this YAML in sync but as the
+# primary training config on Apple Silicon.
+
+# MLX-format Whisper checkpoint hosted by the mlx-community HF org.
+# `whisper-tiny-asr-fp16` is the same architecture as
+# `openai/whisper-tiny` but with weights pre-converted to MLX's
+# native safetensors layout.
+base_model_mlx: mlx-community/whisper-tiny-asr-fp16
+
+target_language: fr
+target_task: transcribe
+
+# Where the merged-and-converted checkpoint lands on HuggingFace once
+# we ship the conversion step (MLX merged → PyTorch HF format).
+output_hf_repo: eborges78/whisper-tiny-french
+
+dataset:
+  name: facebook/multilingual_librispeech
+  config: french
+  # MLS exposes pre-built tiny subsets `1_hours` (241 clips) and
+  # `9_hours` (2 150 clips) specifically for fast iteration. The full
+  # `train` split is 374 k clips / 17 GB across 34 parquet shards, and
+  # mlx-tune's STTSFTTrainer needs the dataset materialised as a list
+  # in memory — `train` would OOM a 16 GB Mac. 9 h is enough for tiny
+  # to learn meaningful French given the LoRA-only update surface;
+  # bump to `train` only on a beefier machine.
+  split_train: "9_hours"
+  split_eval: "test"
+  smoke_split_train: "1_hours"
+  transcript_column: transcript
+  audio_column: audio
+  sampling_rate: 16000
+
+# LoRA adapter sizing. r=16 is a sweet spot for tiny — small enough to
+# train in minutes on M1 Pro, large enough to capture French-specific
+# patterns. target_modules match `mlx-tune`'s example for Whisper.
+lora:
+  r: 16
+  alpha: 16
+  target_modules: ["query", "key", "value", "out"]
+  finetune_encoder: true
+  finetune_decoder: true
+
+training:
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 4
+  learning_rate: 1.0e-5
+  max_steps: 2000           # ~1-2 h on M1 Pro for tiny (LoRA-only)
+  warmup_steps: 100
+  weight_decay: 0.01
+  lr_scheduler_type: linear
+  logging_steps: 50
+  # Override for `--smoke` so the wiring check finishes fast.
+  smoke_max_steps: 30
+
+quality_gate:
+  # mlx-tune doesn't run eval inline (no `Seq2SeqTrainer.evaluate()`
+  # equivalent in the SFT API). WER is measured separately via
+  # `pipelines/benchmark.py --hf-repo eborges78/whisper-tiny-french`
+  # after the merged checkpoint is exported back to HF format.
+  baseline_multilingual_tiny_wer: 0.50
+  target_wer_max: 0.20

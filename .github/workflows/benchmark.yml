@@ -1,0 +1,58 @@
+# GitHub Actions workflow: WER regression gate.
+#
+# Runs the benchmark against the current HuggingFace checkpoint on
+# every PR that touches the pipeline code. Blocks merges that would
+# regress the eval-set WER above the YAML config's threshold.
+#
+# Why HF and not the local CoreML bundle: the CoreML conversion needs
+# Xcode (macOS-only) and would force a macOS GitHub runner. The HF
+# checkpoint runs anywhere — and the conversion step is deterministic
+# enough that "HF WER ≤ threshold" implies "CoreML WER ≈ threshold".
+# Conversion regressions get caught by the manual release build on a
+# Mac before publish.
+
+name: benchmark
+
+on:
+  pull_request:
+    paths:
+      - "pipelines/**"
+      - "configs/**"
+      - "tests/fixtures/**"
+      - "pyproject.toml"
+  workflow_dispatch:
+
+jobs:
+  wer-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v3
+        with:
+          version: "latest"
+      - name: Install deps
+        run: uv sync --dev
+      - name: Hydrate fixtures
+        run: bash tests/fixtures/hydrate.sh
+      - name: Benchmark tiny-fr
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          uv run python pipelines/benchmark.py \
+            --hf-repo eborges78/whisper-tiny-french \
+            --max-wer 0.20 \
+            --report dist/benchmark-tiny.json
+      - name: Benchmark base-fr
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          uv run python pipelines/benchmark.py \
+            --hf-repo eborges78/whisper-base-french \
+            --max-wer 0.10 \
+            --report dist/benchmark-base.json
+      - name: Upload reports
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: benchmark-reports
+          path: dist/benchmark-*.json

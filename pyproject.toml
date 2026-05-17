@@ -1,0 +1,59 @@
+[project]
+name = "whisper-fr-coreml-slim"
+version = "0.1.0"
+description = "Production-ready French Whisper bundles in WhisperKit CoreML slim format"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Emmanuel Borges" }]
+requires-python = ">=3.11,<3.13"
+
+# Pinned, deliberately conservative. The conversion pipeline calls into
+# Apple's coremltools which is finicky about transformers/torch versions —
+# downgrading either silently breaks the export. Bump only after a clean
+# benchmark run.
+dependencies = [
+    # Fine-tuning. transformers is pinned by whisperkit (==4.53 at the
+    # version we're using), so we adopt the same version. torch range
+    # widened accordingly — 2.4 was paired with the old transformers
+    # window; 2.5 / 2.6 work with 4.53.
+    "torch>=2.4",
+    "transformers>=4.50",
+    "datasets>=3.0",
+    "accelerate>=1.0",
+    "evaluate>=0.4",
+    "jiwer>=3.0",                 # WER metric
+    "librosa>=0.10",              # audio resample
+    "soundfile>=0.12",
+    "torchcodec>=0.4",            # required by `datasets` >= 3.x to decode Audio() column
+    # Conversion to CoreML (provided by Argmax). The repo is called
+    # `whisperkittools` but the package itself is published as
+    # `whisperkit` — exposing the `whisperkit-generate-model` CLI.
+    "whisperkit @ git+https://github.com/argmaxinc/whisperkittools.git",
+    "coremltools>=8.0",
+    # Publishing
+    "huggingface-hub>=0.25",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+    "ruff>=0.7",
+    "mypy>=1.13",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "UP", "B", "SIM"]
+ignore = ["E501"]  # line length handled by formatter
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+# Allow `from pipelines.X import …` from inside tests without packaging
+# `pipelines/` as a wheel. Pytest 7+ feature.
+pythonpath = ["."]

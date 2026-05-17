@@ -1,0 +1,1 @@
+la norme 802.11n fonctionne à la fois sur les fréquences 2,4 ghz et 5,0 ghz

@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv-convert/
+.uv/
+uv.lock
+
+# Build artefacts
+dist/
+build/
+*.mlpackage/
+*.mlmodelc/
+
+# HF caches (training datasets are huge)
+.cache/
+.hf_cache/
+data/
+checkpoints/
+runs/
+wandb/
+
+# Audio fixtures: text references + manifest live in git, audio binaries
+# live in HF (they're large, deterministically re-hydratable from the
+# committed manifest). See `tests/fixtures/README.md` for hydrate.py.
+tests/fixtures/golden_*/*.wav
+tests/fixtures/golden_*/*.mp3
+tests/fixtures/golden_*/*.flac
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log

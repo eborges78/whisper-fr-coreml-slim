@@ -1,0 +1,10 @@
+{
+  "final_wer": 0.4488935721812434,
+  "target_wer_max": 0.2,
+  "eval_loss": 0.9817962050437927,
+  "eval_wer": 0.4488935721812434,
+  "eval_runtime": 13.0947,
+  "eval_samples_per_second": 3.818,
+  "eval_steps_per_second": 0.305,
+  "epoch": 6.25
+}
